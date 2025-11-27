@@ -1,0 +1,7 @@
+{
+  "name": "confused-deputy-test",
+  "version": "1.0.0",
+  "dependencies": {
+    "minimist": "1.2.6"
+  }
+}
